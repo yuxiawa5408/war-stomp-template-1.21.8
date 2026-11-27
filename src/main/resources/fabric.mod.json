@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "warstomp",
+	"version": "${version}",
+	"name": "War Stomp",
+	"description": "Adds the War Stomp enchantment and a configurable shockwave.",
+	"authors": [
+		"雨汐Lur"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/war-stomp/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.yuxiluer.warstomp.WarStomp"
+		],
+		"client": [
+			"com.yuxiluer.warstomp.client.WarStompClient"
+		],
+		"modmenu": [
+			"com.yuxiluer.warstomp.client.WarStompModMenu"
+		]
+	},
+	"mixins": [
+		"war-stomp.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.16.14",
+		"minecraft": "~1.21.8",
+		"java": ">=21",
+		"fabric-api": "*",
+		"cloth-config": ">=19.0.147"
+	},
+	"recommends": {
+		"modmenu": ">=15.0.2"
+	}
+}
